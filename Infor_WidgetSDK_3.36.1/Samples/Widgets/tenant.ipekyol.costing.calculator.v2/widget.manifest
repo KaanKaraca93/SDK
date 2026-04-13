@@ -1,0 +1,21 @@
+{
+  "widgetId": "tenant.ipekyol.costing.calculator.v2",
+  "author": "Ipekyol",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Costing Calculator v2",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Costing Calculator v2",
+      "widgetDescription": "Instant costing calculation and save to PLM"
+    },
+    "tr-TR": {
+      "widgetTitle": "Maliyet Hesaplayıcı v2",
+      "widgetDescription": "Anlık maliyet hesaplama ve PLM'e kayıt"
+    }
+  }
+}

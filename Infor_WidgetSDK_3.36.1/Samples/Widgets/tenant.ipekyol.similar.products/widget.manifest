@@ -1,0 +1,21 @@
+{
+  "widgetId": "tenant.ipekyol.similar.products",
+  "author": "Ipekyol",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Similar Products",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Similar Products",
+      "widgetDescription": "Compare similar products by brand and category"
+    },
+    "tr-TR": {
+      "widgetTitle": "Benzer Ürün Karşılaştırması",
+      "widgetDescription": "Marka ve kategori bazlı benzer ürün karşılaştırması"
+    }
+  }
+}

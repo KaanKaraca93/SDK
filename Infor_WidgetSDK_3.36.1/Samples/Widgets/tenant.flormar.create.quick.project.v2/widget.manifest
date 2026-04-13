@@ -1,0 +1,21 @@
+{
+  "widgetId": "tenant.flormar.create.quick.project.v2",
+  "author": "Flormar",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Create Quick Project v2",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Create Quick Project v2",
+      "widgetDescription": "Flormar Quick Project Creation Widget v2"
+    },
+    "tr-TR": {
+      "widgetTitle": "Hızlı Proje Oluştur v2",
+      "widgetDescription": "Flormar Hızlı Proje Oluşturma Widget'ı v2"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+	"widgetId": "ipekyol.range.banner",
+	"type": "inline",
+	"framework": "jquery",
+	"name": "Range Banner Widget",
+	"version": "1.0.0",
+	"category": "data",
+	"applicationLogicalId": "lid://infor.homepages",
+	"moduleName": "widget",
+	"settings": [
+		{
+			"name": "apiUrl",
+			"type": "string",
+			"defaultValue": "https://rangecount-652fcc1f20d9.herokuapp.com/api/banner",
+			"labelId": "apiUrl"
+		}
+	],
+	"localization": {
+		"en-US": {
+			"widgetTitle": "Range Banner Widget",
+			"widgetDescription": "Ipekyol Range tamamlanma durumu gösterimi",
+			"apiUrl": "API URL"
+		},
+		"tr-TR": {
+			"widgetTitle": "Range Banner Widget",
+			"widgetDescription": "İpekyol Range tamamlanma durumu gösterimi",
+			"apiUrl": "API URL"
+		}
+	}
+}

@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.simple.test",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Simple Test Widget",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Simple Test Widget",
+      "widgetDescription": "Simple test widget for button visibility"
+    },
+    "tr-TR": {
+      "widgetTitle": "Basit Test Widget",
+      "widgetDescription": "Buton görünürlüğü için basit test"
+    }
+  }
+}

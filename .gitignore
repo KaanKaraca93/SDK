@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# SDK temp/build artifacts
+Infor_WidgetSDK_3.36.1/Samples/Widgets/_lime_temp_*/
+Infor_WidgetSDK_3.36.1/Samples/Widgets/*.js.map
+
+# Compiled JS (sadece source TS yeterli, JS build edilir)
+# widget.js dosyaları kalsın (deploy için gerekli)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+*.suo
+*.user
+
+# Zip (büyük dosyalar — Builds klasörü hariç)
+ipekyol-range-banner.zip
+widgets.zip

@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.price.updater",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Price Updater",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Price Updater",
+      "widgetDescription": "Calculate and update style prices automatically"
+    },
+    "tr-TR": {
+      "widgetTitle": "Fiyat Güncelleyici",
+      "widgetDescription": "Style fiyatlarını otomatik hesapla ve güncelle"
+    }
+  }
+}

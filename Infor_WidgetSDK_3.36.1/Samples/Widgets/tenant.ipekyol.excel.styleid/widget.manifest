@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.excel.styleid",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Excel StyleId Lookup",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Excel StyleId Lookup",
+      "widgetDescription": "Upload Excel with StyleIds and fetch StyleCodes from PLM"
+    },
+    "tr-TR": {
+      "widgetTitle": "Excel StyleId Sorgulama",
+      "widgetDescription": "Excel'den StyleId okuyup PLM'den StyleCode sorgular"
+    }
+  }
+}

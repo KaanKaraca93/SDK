@@ -1,0 +1,29 @@
+{
+  "widgetId": "tenant.ipekyol.trim.barcode",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Trim Barcode",
+  "version": "1.0.0",
+  "category": "data",
+  "moduleName": "widget",
+  "enableSettings": false,
+  "enableTitleEdit": true,
+  "enableCatalog": true,
+  "requiresConfig": false,
+  "enablePublish": true,
+  "enableSettingsWhenPublished": false,
+  "standardParameters": false,
+  "hide": false,
+  "deployment": 0,
+  "main": "widget.js",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Trim Barcode",
+      "widgetDescription": "Assign barcodes to Trim SKUs"
+    },
+    "tr-TR": {
+      "widgetTitle": "Trim Barkod",
+      "widgetDescription": "Trim SKU'larına barkod ata"
+    }
+  }
+}

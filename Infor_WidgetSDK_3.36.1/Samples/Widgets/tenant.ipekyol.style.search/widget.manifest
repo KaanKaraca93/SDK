@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.style.search",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Style Search",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Style Search",
+      "widgetDescription": "Search styles by code and navigate to PLM"
+    },
+    "tr-TR": {
+      "widgetTitle": "Style Arama",
+      "widgetDescription": "Style koduna göre ara ve PLM'e git"
+    }
+  }
+}

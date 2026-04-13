@@ -1,0 +1,43 @@
+{
+  "widgetId": "ipekyol.range.banner",
+  "title": "Range Banner Widget",
+  "type": "inline",
+  "version": "1.0.0",
+  "author": "Ipekyol",
+  "displayVersion": "1.0.0",
+  "targets": [
+    "default"
+  ],
+  "moduleName": "widget",
+  "settings": [
+    {
+      "name": "apiUrl",
+      "labelId": "apiUrl",
+      "isUser": false,
+      "maxLength": 0,
+      "isEnabledWhenPublished": true,
+      "isMandatory": false,
+      "isVisible": true,
+      "isEnabled": true,
+      "isHidden": false
+    }
+  ],
+  "category": "data",
+  "enableSettings": true,
+  "enableTitleEdit": true,
+  "enableCatalog": true,
+  "requiresConfig": false,
+  "enablePublish": true,
+  "enableSettingsWhenPublished": true,
+  "framework": "jquery",
+  "standardParameters": false,
+  "hide": false,
+  "deployment": 0,
+  "targetsDef": [
+    "default"
+  ],
+  "enableSettingsDef": true,
+  "enableTitleEditDef": true,
+  "main": "widget.js",
+  "icon": "icon.svg"
+}

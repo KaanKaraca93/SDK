@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.price.final",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Price Calculator Final",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Price Calculator Final",
+      "widgetDescription": "Calculate and save price with markup"
+    },
+    "tr-TR": {
+      "widgetTitle": "Fiyat Hesaplayıcı Final",
+      "widgetDescription": "Markup ile fiyat hesapla ve kaydet"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "widgetId": "tenant.flormar.costing.summary",
+  "author": "Flormar",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Flormar Costing Summary",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Costing Summary",
+      "widgetDescription": "Product pricing elements and KPI dashboard"
+    },
+    "tr-TR": {
+      "widgetTitle": "Maliyet Özeti",
+      "widgetDescription": "Ürün fiyatlama kalemleri ve KPI paneli"
+    }
+  }
+}

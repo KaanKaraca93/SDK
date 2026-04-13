@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.style.colorways",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Style Colorways",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Style Colorways",
+      "widgetDescription": "Shows colorways for selected style from PLM"
+    },
+    "tr-TR": {
+      "widgetTitle": "Style Colorway'leri",
+      "widgetDescription": "Seçilen style için PLM'den colorway'leri gösterir"
+    }
+  }
+}

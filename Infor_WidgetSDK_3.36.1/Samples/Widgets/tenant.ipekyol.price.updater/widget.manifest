@@ -1,0 +1,20 @@
+{
+  "widgetId": "tenant.ipekyol.markup.tool",
+  "type": "inline",
+  "framework": "jquery",
+  "name": "Markup Tool",
+  "version": "1.0.0",
+  "category": "application",
+  "applicationLogicalId": "lid://infor.fashionplm.fplm",
+  "moduleName": "widget",
+  "localization": {
+    "en-US": {
+      "widgetTitle": "Markup Tool",
+      "widgetDescription": "Calculate price with markup and update FreeField4"
+    },
+    "tr-TR": {
+      "widgetTitle": "Markup Aracı",
+      "widgetDescription": "Markup ile fiyat hesapla ve FreeField4'e yaz"
+    }
+  }
+}

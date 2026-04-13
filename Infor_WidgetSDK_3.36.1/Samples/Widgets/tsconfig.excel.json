@@ -1,0 +1,10 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"noEmitOnError": false
+	},
+	"include": [
+		"tenant.ipekyol.excel.styleid/**/*.ts"
+	],
+	"exclude": []
+}
